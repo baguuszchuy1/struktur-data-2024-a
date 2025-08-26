@@ -1,3 +1,5 @@
 merekam perubahan yang terjadi di dalam folder
 
 halo saya test 1
+
+- Halo saya mahasiswa pendikom
